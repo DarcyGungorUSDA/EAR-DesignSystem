@@ -1,7 +1,7 @@
 # EAR Design System
-I've seen a lot of style guides in my professional life, so I imagine that 
+
 ## What's a design system?
-IBM 
+
 ## Why have a design system?
 * **It saves time**: Data scientists at Figma hypothesized that creating from scratch, looking for old files to use as starting points, and making decisions about text styles, colors, and other formatting takes time. They tested their hypothesis by giving , and found that a test task was completed 34% measured a   design systems save time by preventing 
 
